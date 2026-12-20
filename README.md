@@ -38,6 +38,9 @@ The dataset contains sales-related information, including:
 - Sales_Dashboard.pbix – Power BI dashboard file.
 - Sales_Dashboard.png – Dashboard screenshot.
 - Dataset – Original sales dataset.
+  
+## Demo
+https://github.com/shrutibobade8788/Sales-Dashboard-Project/blob/82c4ad17ca29cef4236fb37d5ce6026a2e3d170e/powerbi%20sales%20dashboard.pbit
 
 ## Conclusion
 This project helped me gain practical experience in data cleaning, data transformation, data analysis, and visualization using Power BI.
