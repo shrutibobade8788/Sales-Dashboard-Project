@@ -39,9 +39,6 @@ The dataset contains sales-related information, including:
 - Sales_Dashboard.png – Dashboard screenshot.
 - Dataset – Original sales dataset.
   
-## Demo
-
-
 ## Conclusion
 This project helped me gain practical experience in data cleaning, data transformation, data analysis, and visualization using Power BI.
 
